@@ -1,0 +1,29 @@
+{
+  "": {
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/master.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CardDeckFactory.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CoreModels.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/GoStopEngine.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/ScoreCalculator.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swiftdeps"
+  }
+}

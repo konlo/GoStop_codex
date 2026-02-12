@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/master.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/Tests/DebuggerTests/DebugPipelineTests.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests.swiftdeps"
+  }
+}

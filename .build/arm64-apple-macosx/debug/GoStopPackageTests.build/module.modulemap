@@ -1,0 +1,4 @@
+module GoStopPackageTests {
+    header "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/GoStopPackageTests-Swift.h"
+    requires objc
+}

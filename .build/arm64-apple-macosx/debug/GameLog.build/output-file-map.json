@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/master.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/GameLog/Sources/GameLog/GameJournal.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swiftdeps"
+  }
+}

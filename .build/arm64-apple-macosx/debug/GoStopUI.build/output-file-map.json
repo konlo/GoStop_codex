@@ -1,0 +1,23 @@
+{
+  "": {
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/master.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.swiftdeps"
+  }
+}

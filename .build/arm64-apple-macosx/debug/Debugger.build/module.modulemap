@@ -1,0 +1,4 @@
+module Debugger {
+    header "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/Debugger-Swift.h"
+    requires objc
+}

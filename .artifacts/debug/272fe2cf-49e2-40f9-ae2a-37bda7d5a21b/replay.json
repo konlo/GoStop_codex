@@ -1,0 +1,716 @@
+{
+  "eventCount" : 3,
+  "events" : [
+    {
+      "afterHash" : "1abb5b6358d70a1606dda6ab46b1e963b4e7a782b0d95b4bd6f014589a3ab8e9",
+      "beforeHash" : "1abb5b6358d70a1606dda6ab46b1e963b4e7a782b0d95b4bd6f014589a3ab8e9",
+      "command" : "state",
+      "id" : "2983E51D-46DF-473B-A0A5-29644D5FB33D",
+      "state" : {
+        "currentPlayerIndex" : 0,
+        "drawPile" : [
+
+        ],
+        "gamePhase" : "setup",
+        "isPaused" : false,
+        "isReplayMode" : false,
+        "message" : "Welcome to GoStop",
+        "players" : [
+          {
+            "capturedCards" : [
+
+            ],
+            "goCount" : 0,
+            "handCards" : [
+
+            ],
+            "id" : 0,
+            "ppeokCount" : 0,
+            "score" : 0
+          },
+          {
+            "capturedCards" : [
+
+            ],
+            "goCount" : 0,
+            "handCards" : [
+
+            ],
+            "id" : 1,
+            "ppeokCount" : 0,
+            "score" : 0
+          }
+        ],
+        "tableCards" : [
+
+        ],
+        "turnStep" : "selectHandCard"
+      },
+      "traceId" : "a",
+      "ts" : 1770907797574
+    },
+    {
+      "afterHash" : "793f5805901750480529beee24ae1411200180d08aec364a520110d4cabb5608",
+      "beforeHash" : "1abb5b6358d70a1606dda6ab46b1e963b4e7a782b0d95b4bd6f014589a3ab8e9",
+      "command" : "start",
+      "id" : "7436EE83-4D4E-4599-ABAD-F80CB0193EE3",
+      "state" : {
+        "currentPlayerIndex" : 0,
+        "drawPile" : [
+          {
+            "id" : "22B75AA5-42E2-47C3-B577-727C8937F6A7",
+            "kind" : "junk",
+            "month" : 11,
+            "slot" : 4
+          },
+          {
+            "id" : "39ECFB22-0048-45D1-8CB7-7E7F71961530",
+            "kind" : "junk",
+            "month" : 1,
+            "slot" : 3
+          },
+          {
+            "id" : "E47BFA3C-0549-4213-A354-B93D5BE18298",
+            "kind" : "ribbon",
+            "month" : 10,
+            "slot" : 2
+          },
+          {
+            "id" : "42FD9AB3-35EF-4363-8705-72EE8EC51E1E",
+            "kind" : "junk",
+            "month" : 3,
+            "slot" : 4
+          },
+          {
+            "id" : "B42A2512-905F-4DE7-BE27-DB9E4826AE56",
+            "kind" : "animal",
+            "month" : 10,
+            "slot" : 1
+          },
+          {
+            "id" : "7F0C9BFF-C155-4753-89A0-F2D961689276",
+            "kind" : "animal",
+            "month" : 4,
+            "slot" : 1
+          },
+          {
+            "id" : "933AE684-3CB3-466C-9700-66A63254CA2B",
+            "kind" : "animal",
+            "month" : 8,
+            "slot" : 2
+          },
+          {
+            "id" : "F89FD793-8F0E-4C44-AFAE-164156BD7F83",
+            "kind" : "junk",
+            "month" : 8,
+            "slot" : 3
+          },
+          {
+            "id" : "9852A599-6887-40AF-91A2-F857261512E7",
+            "kind" : "junk",
+            "month" : 4,
+            "slot" : 4
+          },
+          {
+            "id" : "74F982AB-AA97-4414-B93F-2972A601E64F",
+            "kind" : "junk",
+            "month" : 9,
+            "slot" : 3
+          },
+          {
+            "id" : "368A60B1-C2A4-44FC-8016-F6A1563B1BF1",
+            "kind" : "junk",
+            "month" : 9,
+            "slot" : 4
+          },
+          {
+            "id" : "4FFED091-2599-4713-A666-7EDBA8205E44",
+            "kind" : "ribbon",
+            "month" : 11,
+            "slot" : 3
+          },
+          {
+            "id" : "953CCC3E-6045-4A58-AFA6-3912D505DA12",
+            "kind" : "bright",
+            "month" : 3,
+            "slot" : 1
+          },
+          {
+            "id" : "A6329358-CD50-445F-8C40-B3ECF082B99F",
+            "kind" : "junk",
+            "month" : 10,
+            "slot" : 4
+          },
+          {
+            "id" : "15E78208-2F4F-4C58-ADB5-2CAE1BE14719",
+            "kind" : "junk",
+            "month" : 7,
+            "slot" : 4
+          },
+          {
+            "id" : "C5834B41-6727-4477-8137-2AA6D2F39357",
+            "kind" : "junk",
+            "month" : 12,
+            "slot" : 4
+          },
+          {
+            "id" : "B252213B-481D-4881-9B5C-352B09D0C8A1",
+            "kind" : "bright",
+            "month" : 1,
+            "slot" : 1
+          },
+          {
+            "id" : "F421C2CC-2BCF-4E99-AA7C-A90537168EE2",
+            "kind" : "animal",
+            "month" : 9,
+            "slot" : 1
+          },
+          {
+            "id" : "FBE340C9-927E-4B40-9A5A-1D80161CDB12",
+            "kind" : "junk",
+            "month" : 10,
+            "slot" : 3
+          }
+        ],
+        "gamePhase" : "playing",
+        "isPaused" : false,
+        "isReplayMode" : false,
+        "message" : "Turn 1",
+        "players" : [
+          {
+            "capturedCards" : [
+
+            ],
+            "goCount" : 0,
+            "handCards" : [
+              {
+                "id" : "9421AECA-A8CC-42D6-9DF3-98B94932DB6D",
+                "kind" : "animal",
+                "month" : 2,
+                "slot" : 1
+              },
+              {
+                "id" : "112DC4E3-09CF-49BC-A4FD-9DEA954C2E19",
+                "kind" : "animal",
+                "month" : 5,
+                "slot" : 1
+              },
+              {
+                "id" : "77CB684E-2971-4CA8-804C-524DD76A3BE0",
+                "kind" : "ribbon",
+                "month" : 6,
+                "slot" : 2
+              },
+              {
+                "id" : "5E4CCA7C-6A01-41EF-803E-BC3C26290699",
+                "kind" : "bright",
+                "month" : 11,
+                "slot" : 1
+              },
+              {
+                "id" : "C7C7CA82-565C-407F-A21F-748A8DA10DE6",
+                "kind" : "junk",
+                "month" : 6,
+                "slot" : 4
+              },
+              {
+                "id" : "6E6B610C-2682-44B7-B6FB-7B07C2C6EA93",
+                "kind" : "junk",
+                "month" : 2,
+                "slot" : 4
+              },
+              {
+                "id" : "321E0C91-0802-49D9-8EE5-10205AB634DC",
+                "kind" : "junk",
+                "month" : 6,
+                "slot" : 3
+              },
+              {
+                "id" : "08F60E43-0052-4DEE-9418-AC72BD655793",
+                "kind" : "junk",
+                "month" : 7,
+                "slot" : 3
+              },
+              {
+                "id" : "F1BF3F3D-4AB1-4FF7-AFA3-F992AED060C8",
+                "kind" : "ribbon",
+                "month" : 4,
+                "slot" : 2
+              },
+              {
+                "id" : "6713E919-973E-4ADC-8BA7-4FFC4DFBFF0B",
+                "kind" : "bright",
+                "month" : 12,
+                "slot" : 1
+              }
+            ],
+            "id" : 0,
+            "ppeokCount" : 0,
+            "score" : 0
+          },
+          {
+            "capturedCards" : [
+              {
+                "id" : "B18420CA-1D2A-4A5F-986F-47CE274F3950",
+                "kind" : "junk",
+                "month" : 5,
+                "slot" : 3
+              },
+              {
+                "id" : "24A6DF68-AF2A-4939-9C8E-6DB92414A888",
+                "kind" : "junk",
+                "month" : 5,
+                "slot" : 4
+              }
+            ],
+            "goCount" : 0,
+            "handCards" : [
+              {
+                "id" : "FEC63F92-FB36-47A8-9183-617503C7DFD7",
+                "kind" : "junk",
+                "month" : 2,
+                "slot" : 3
+              },
+              {
+                "id" : "D5679207-A0C2-4AD0-83DE-B0FCBD99FD3F",
+                "kind" : "ribbon",
+                "month" : 1,
+                "slot" : 2
+              },
+              {
+                "id" : "76CA656F-1D56-49F2-8499-116191085535",
+                "kind" : "junk",
+                "month" : 3,
+                "slot" : 3
+              },
+              {
+                "id" : "9A2A1618-7961-4706-83D9-C75A9D79EAB1",
+                "kind" : "junk",
+                "month" : 12,
+                "slot" : 3
+              },
+              {
+                "id" : "BD710FA9-914E-43FF-A1E1-903AF6BD518B",
+                "kind" : "junk",
+                "month" : 12,
+                "slot" : 2
+              },
+              {
+                "id" : "3FC1E4C1-66AD-4B60-AD6F-78EFA736A83C",
+                "kind" : "animal",
+                "month" : 6,
+                "slot" : 1
+              },
+              {
+                "id" : "99A91103-7A57-4104-BFA8-62CC7C38E47E",
+                "kind" : "junk",
+                "month" : 8,
+                "slot" : 4
+              },
+              {
+                "id" : "722D7956-FC6C-4B9C-85AB-3E61D8DEEB2B",
+                "kind" : "ribbon",
+                "month" : 3,
+                "slot" : 2
+              },
+              {
+                "id" : "7BAB35D4-52B1-4F39-9273-18BFACCC1A4F",
+                "kind" : "animal",
+                "month" : 11,
+                "slot" : 2
+              }
+            ],
+            "id" : 1,
+            "ppeokCount" : 0,
+            "score" : 0
+          }
+        ],
+        "tableCards" : [
+          {
+            "id" : "94984191-CC4E-4463-B3D9-6216C184341E",
+            "kind" : "junk",
+            "month" : 4,
+            "slot" : 3
+          },
+          {
+            "id" : "3DD77729-F0E6-4155-9E50-5B59E7C1D473",
+            "kind" : "ribbon",
+            "month" : 7,
+            "slot" : 2
+          },
+          {
+            "id" : "851AD326-C49D-44AE-A89E-0FE1CC62F659",
+            "kind" : "ribbon",
+            "month" : 2,
+            "slot" : 2
+          },
+          {
+            "id" : "C73749BB-9196-47D4-8C9A-E93A05B344B1",
+            "kind" : "animal",
+            "month" : 7,
+            "slot" : 1
+          },
+          {
+            "id" : "F42CF573-6DF1-4F01-BA5F-6A6302314900",
+            "kind" : "junk",
+            "month" : 1,
+            "slot" : 4
+          },
+          {
+            "id" : "2FAE07D7-B3C6-4C61-95FC-5F8788161D15",
+            "kind" : "ribbon",
+            "month" : 9,
+            "slot" : 2
+          },
+          {
+            "id" : "0179854C-1509-4921-919F-246D1A4ACECD",
+            "kind" : "ribbon",
+            "month" : 5,
+            "slot" : 2
+          },
+          {
+            "id" : "D8EF0C82-E1AB-4D0E-BAE8-738BBF7908E0",
+            "kind" : "bright",
+            "month" : 8,
+            "slot" : 1
+          }
+        ],
+        "turnStep" : "selectHandCard"
+      },
+      "traceId" : "b",
+      "ts" : 1770907797576
+    },
+    {
+      "afterHash" : "793f5805901750480529beee24ae1411200180d08aec364a520110d4cabb5608",
+      "beforeHash" : "793f5805901750480529beee24ae1411200180d08aec364a520110d4cabb5608",
+      "command" : "state",
+      "id" : "43735923-ABC5-4141-9DAC-9F18202860F7",
+      "state" : {
+        "currentPlayerIndex" : 0,
+        "drawPile" : [
+          {
+            "id" : "22B75AA5-42E2-47C3-B577-727C8937F6A7",
+            "kind" : "junk",
+            "month" : 11,
+            "slot" : 4
+          },
+          {
+            "id" : "39ECFB22-0048-45D1-8CB7-7E7F71961530",
+            "kind" : "junk",
+            "month" : 1,
+            "slot" : 3
+          },
+          {
+            "id" : "E47BFA3C-0549-4213-A354-B93D5BE18298",
+            "kind" : "ribbon",
+            "month" : 10,
+            "slot" : 2
+          },
+          {
+            "id" : "42FD9AB3-35EF-4363-8705-72EE8EC51E1E",
+            "kind" : "junk",
+            "month" : 3,
+            "slot" : 4
+          },
+          {
+            "id" : "B42A2512-905F-4DE7-BE27-DB9E4826AE56",
+            "kind" : "animal",
+            "month" : 10,
+            "slot" : 1
+          },
+          {
+            "id" : "7F0C9BFF-C155-4753-89A0-F2D961689276",
+            "kind" : "animal",
+            "month" : 4,
+            "slot" : 1
+          },
+          {
+            "id" : "933AE684-3CB3-466C-9700-66A63254CA2B",
+            "kind" : "animal",
+            "month" : 8,
+            "slot" : 2
+          },
+          {
+            "id" : "F89FD793-8F0E-4C44-AFAE-164156BD7F83",
+            "kind" : "junk",
+            "month" : 8,
+            "slot" : 3
+          },
+          {
+            "id" : "9852A599-6887-40AF-91A2-F857261512E7",
+            "kind" : "junk",
+            "month" : 4,
+            "slot" : 4
+          },
+          {
+            "id" : "74F982AB-AA97-4414-B93F-2972A601E64F",
+            "kind" : "junk",
+            "month" : 9,
+            "slot" : 3
+          },
+          {
+            "id" : "368A60B1-C2A4-44FC-8016-F6A1563B1BF1",
+            "kind" : "junk",
+            "month" : 9,
+            "slot" : 4
+          },
+          {
+            "id" : "4FFED091-2599-4713-A666-7EDBA8205E44",
+            "kind" : "ribbon",
+            "month" : 11,
+            "slot" : 3
+          },
+          {
+            "id" : "953CCC3E-6045-4A58-AFA6-3912D505DA12",
+            "kind" : "bright",
+            "month" : 3,
+            "slot" : 1
+          },
+          {
+            "id" : "A6329358-CD50-445F-8C40-B3ECF082B99F",
+            "kind" : "junk",
+            "month" : 10,
+            "slot" : 4
+          },
+          {
+            "id" : "15E78208-2F4F-4C58-ADB5-2CAE1BE14719",
+            "kind" : "junk",
+            "month" : 7,
+            "slot" : 4
+          },
+          {
+            "id" : "C5834B41-6727-4477-8137-2AA6D2F39357",
+            "kind" : "junk",
+            "month" : 12,
+            "slot" : 4
+          },
+          {
+            "id" : "B252213B-481D-4881-9B5C-352B09D0C8A1",
+            "kind" : "bright",
+            "month" : 1,
+            "slot" : 1
+          },
+          {
+            "id" : "F421C2CC-2BCF-4E99-AA7C-A90537168EE2",
+            "kind" : "animal",
+            "month" : 9,
+            "slot" : 1
+          },
+          {
+            "id" : "FBE340C9-927E-4B40-9A5A-1D80161CDB12",
+            "kind" : "junk",
+            "month" : 10,
+            "slot" : 3
+          }
+        ],
+        "gamePhase" : "playing",
+        "isPaused" : false,
+        "isReplayMode" : false,
+        "message" : "Turn 1",
+        "players" : [
+          {
+            "capturedCards" : [
+
+            ],
+            "goCount" : 0,
+            "handCards" : [
+              {
+                "id" : "9421AECA-A8CC-42D6-9DF3-98B94932DB6D",
+                "kind" : "animal",
+                "month" : 2,
+                "slot" : 1
+              },
+              {
+                "id" : "112DC4E3-09CF-49BC-A4FD-9DEA954C2E19",
+                "kind" : "animal",
+                "month" : 5,
+                "slot" : 1
+              },
+              {
+                "id" : "77CB684E-2971-4CA8-804C-524DD76A3BE0",
+                "kind" : "ribbon",
+                "month" : 6,
+                "slot" : 2
+              },
+              {
+                "id" : "5E4CCA7C-6A01-41EF-803E-BC3C26290699",
+                "kind" : "bright",
+                "month" : 11,
+                "slot" : 1
+              },
+              {
+                "id" : "C7C7CA82-565C-407F-A21F-748A8DA10DE6",
+                "kind" : "junk",
+                "month" : 6,
+                "slot" : 4
+              },
+              {
+                "id" : "6E6B610C-2682-44B7-B6FB-7B07C2C6EA93",
+                "kind" : "junk",
+                "month" : 2,
+                "slot" : 4
+              },
+              {
+                "id" : "321E0C91-0802-49D9-8EE5-10205AB634DC",
+                "kind" : "junk",
+                "month" : 6,
+                "slot" : 3
+              },
+              {
+                "id" : "08F60E43-0052-4DEE-9418-AC72BD655793",
+                "kind" : "junk",
+                "month" : 7,
+                "slot" : 3
+              },
+              {
+                "id" : "F1BF3F3D-4AB1-4FF7-AFA3-F992AED060C8",
+                "kind" : "ribbon",
+                "month" : 4,
+                "slot" : 2
+              },
+              {
+                "id" : "6713E919-973E-4ADC-8BA7-4FFC4DFBFF0B",
+                "kind" : "bright",
+                "month" : 12,
+                "slot" : 1
+              }
+            ],
+            "id" : 0,
+            "ppeokCount" : 0,
+            "score" : 0
+          },
+          {
+            "capturedCards" : [
+              {
+                "id" : "B18420CA-1D2A-4A5F-986F-47CE274F3950",
+                "kind" : "junk",
+                "month" : 5,
+                "slot" : 3
+              },
+              {
+                "id" : "24A6DF68-AF2A-4939-9C8E-6DB92414A888",
+                "kind" : "junk",
+                "month" : 5,
+                "slot" : 4
+              }
+            ],
+            "goCount" : 0,
+            "handCards" : [
+              {
+                "id" : "FEC63F92-FB36-47A8-9183-617503C7DFD7",
+                "kind" : "junk",
+                "month" : 2,
+                "slot" : 3
+              },
+              {
+                "id" : "D5679207-A0C2-4AD0-83DE-B0FCBD99FD3F",
+                "kind" : "ribbon",
+                "month" : 1,
+                "slot" : 2
+              },
+              {
+                "id" : "76CA656F-1D56-49F2-8499-116191085535",
+                "kind" : "junk",
+                "month" : 3,
+                "slot" : 3
+              },
+              {
+                "id" : "9A2A1618-7961-4706-83D9-C75A9D79EAB1",
+                "kind" : "junk",
+                "month" : 12,
+                "slot" : 3
+              },
+              {
+                "id" : "BD710FA9-914E-43FF-A1E1-903AF6BD518B",
+                "kind" : "junk",
+                "month" : 12,
+                "slot" : 2
+              },
+              {
+                "id" : "3FC1E4C1-66AD-4B60-AD6F-78EFA736A83C",
+                "kind" : "animal",
+                "month" : 6,
+                "slot" : 1
+              },
+              {
+                "id" : "99A91103-7A57-4104-BFA8-62CC7C38E47E",
+                "kind" : "junk",
+                "month" : 8,
+                "slot" : 4
+              },
+              {
+                "id" : "722D7956-FC6C-4B9C-85AB-3E61D8DEEB2B",
+                "kind" : "ribbon",
+                "month" : 3,
+                "slot" : 2
+              },
+              {
+                "id" : "7BAB35D4-52B1-4F39-9273-18BFACCC1A4F",
+                "kind" : "animal",
+                "month" : 11,
+                "slot" : 2
+              }
+            ],
+            "id" : 1,
+            "ppeokCount" : 0,
+            "score" : 0
+          }
+        ],
+        "tableCards" : [
+          {
+            "id" : "94984191-CC4E-4463-B3D9-6216C184341E",
+            "kind" : "junk",
+            "month" : 4,
+            "slot" : 3
+          },
+          {
+            "id" : "3DD77729-F0E6-4155-9E50-5B59E7C1D473",
+            "kind" : "ribbon",
+            "month" : 7,
+            "slot" : 2
+          },
+          {
+            "id" : "851AD326-C49D-44AE-A89E-0FE1CC62F659",
+            "kind" : "ribbon",
+            "month" : 2,
+            "slot" : 2
+          },
+          {
+            "id" : "C73749BB-9196-47D4-8C9A-E93A05B344B1",
+            "kind" : "animal",
+            "month" : 7,
+            "slot" : 1
+          },
+          {
+            "id" : "F42CF573-6DF1-4F01-BA5F-6A6302314900",
+            "kind" : "junk",
+            "month" : 1,
+            "slot" : 4
+          },
+          {
+            "id" : "2FAE07D7-B3C6-4C61-95FC-5F8788161D15",
+            "kind" : "ribbon",
+            "month" : 9,
+            "slot" : 2
+          },
+          {
+            "id" : "0179854C-1509-4921-919F-246D1A4ACECD",
+            "kind" : "ribbon",
+            "month" : 5,
+            "slot" : 2
+          },
+          {
+            "id" : "D8EF0C82-E1AB-4D0E-BAE8-738BBF7908E0",
+            "kind" : "bright",
+            "month" : 8,
+            "slot" : 1
+          }
+        ],
+        "turnStep" : "selectHandCard"
+      },
+      "traceId" : "c",
+      "ts" : 1770907797577
+    }
+  ],
+  "exportedAt" : 1770907797582
+}

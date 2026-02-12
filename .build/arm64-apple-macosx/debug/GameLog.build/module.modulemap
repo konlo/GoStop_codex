@@ -1,0 +1,4 @@
+module GameLog {
+    header "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameLog-Swift.h"
+    requires objc
+}

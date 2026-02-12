@@ -1,0 +1,2143 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.xctest/Contents/MacOS/GoStopPackageTests",
+      "packagePath" : "/Users/najongseong/git_repository/GoStop",
+      "productName" : "GoStopPackageTests"
+    }
+  ],
+  "copyCommands" : {
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStop_GoStopUI.bundle/Assets.xcassets" : {
+      "inputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Resources/Assets.xcassets"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStop_GoStopUI.bundle/Assets.xcassets"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.CoreEngine-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CardDeckFactory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CoreModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/GoStopEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/ScoreCalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreEngine",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreEngine-Swift.h",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CardDeckFactory.swift",
+        "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CoreModels.swift",
+        "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/GoStopEngine.swift",
+        "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/ScoreCalculator.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CoreEngineTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/ActionGuardTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/SpecialRuleTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreEngineTests",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngineTests.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngineTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/ActionGuardTests.swift",
+        "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/SpecialRuleTests.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.Debugger-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Debugger/Sources/Debugger/DebugPipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLog.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "Debugger",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/Debugger.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/DebugPipeline.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/Debugger-Swift.h",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/DebugPipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/Debugger.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Debugger/Sources/Debugger/DebugPipeline.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DebuggerTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/DebuggerTests/DebugPipelineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/Debugger.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLog.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "DebuggerTests",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/DebuggerTests.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/DebuggerTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Tests/DebuggerTests/DebugPipelineTests.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GameLog-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/GameLog/Sources/GameLog/GameJournal.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GameLog",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLog.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameLog-Swift.h",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLog.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/GameLog/Sources/GameLog/GameJournal.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GameLogTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GameLogTests/GameJournalTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLog.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GameLogTests",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLogTests.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/GameJournalTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/GameJournalTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLogTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Tests/GameLogTests/GameJournalTests.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GoStopPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKitTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUITests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLogTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/DebuggerTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngineTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GoStopPackageTests",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/GoStopPackageTests-Swift.h",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GoStopTestCLI-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopTestCLI/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "GoStopTestCLI",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopTestCLI.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "GoStopTestCLI_main",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopTestCLI.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopTestCLI/main.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GoStopUI-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<GoStopUI-arm64-apple-macosx15.0-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GoStopUI",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUI.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GoStopUI-Swift.h",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUI.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift",
+        "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GoStopUITests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUI.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GoStopUITests",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUITests.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUITests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift",
+        "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.TestCLIKit-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GameLog.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/Debugger.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "TestCLIKit",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKit.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestCLIKit-Swift.h",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.TestCLIKitTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/CoreEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "TestCLIKitTests",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKitTests.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/TestBridgeContractTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/TestBridgeContractTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKitTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "CoreEngine" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreEngine",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CardDeckFactory.swift",
+      "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CoreModels.swift",
+      "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/GoStopEngine.swift",
+      "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/ScoreCalculator.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreEngine-Swift.h",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "CoreEngineTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreEngineTests",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/ActionGuardTests.swift",
+      "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/SpecialRuleTests.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "Debugger" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "Debugger",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/Debugger/Sources/Debugger/DebugPipeline.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/Debugger-Swift.h",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "DebuggerTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "DebuggerTests",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/Tests/DebuggerTests/DebugPipelineTests.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "GameLog" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GameLog",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/GameLog/Sources/GameLog/GameJournal.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameLog-Swift.h",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "GameLogTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GameLogTests",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/Tests/GameLogTests/GameJournalTests.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "GoStopPackageTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GoStopPackageTests",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/GoStopPackageTests-Swift.h",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "GoStopTestCLI" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GoStopTestCLI",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopTestCLI/main.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "GoStopTestCLI_main",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "GoStopUI" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GoStopUI",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift",
+      "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GoStopUI-Swift.h",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "GoStopUITests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GoStopUITests",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift",
+      "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "TestCLIKit" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "TestCLIKit",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestCLIKit-Swift.h",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "TestCLIKitTests" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "TestCLIKitTests",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "CoreEngine" : [
+
+    ],
+    "CoreEngineTests" : [
+      "CoreEngine"
+    ],
+    "Debugger" : [
+      "GameLog",
+      "CoreEngine"
+    ],
+    "DebuggerTests" : [
+      "Debugger",
+      "GameLog",
+      "CoreEngine"
+    ],
+    "GameLog" : [
+      "CoreEngine"
+    ],
+    "GameLogTests" : [
+      "GameLog",
+      "CoreEngine"
+    ],
+    "GoStopPackageTests" : [
+      "CoreEngineTests",
+      "DebuggerTests",
+      "GameLogTests",
+      "GoStopUITests",
+      "GoStopUI",
+      "TestCLIKitTests",
+      "TestCLIKit",
+      "Debugger",
+      "GameLog",
+      "CoreEngine"
+    ],
+    "GoStopTestCLI" : [
+      "TestCLIKit",
+      "Debugger",
+      "GameLog",
+      "CoreEngine"
+    ],
+    "GoStopUI" : [
+      "CoreEngine"
+    ],
+    "GoStopUITests" : [
+      "GoStopUI",
+      "CoreEngine"
+    ],
+    "TestCLIKit" : [
+      "Debugger",
+      "GameLog",
+      "CoreEngine"
+    ],
+    "TestCLIKitTests" : [
+      "TestCLIKit",
+      "Debugger",
+      "GameLog",
+      "CoreEngine"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CardDeckFactory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/CoreModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/GoStopEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/CoreEngine/Sources/CoreEngine/ScoreCalculator.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/ActionGuardTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/SpecialRuleTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Debugger/Sources/Debugger/DebugPipeline.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/DebuggerTests/DebugPipelineTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/GameLog/Sources/GameLog/GameJournal.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GameLogTests/GameJournalTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/DebugPipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/DebuggerTests.build/DebugPipelineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/GameJournalTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/TestBridgeContractTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI-entitlement.plist"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopTestCLI/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/DebugPipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopTestCLI.product/Objects.LinkFileList"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

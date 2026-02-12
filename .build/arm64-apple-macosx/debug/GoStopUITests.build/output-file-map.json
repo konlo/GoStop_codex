@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/master.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swiftdeps"
+  }
+}

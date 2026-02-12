@@ -1,0 +1,4 @@
+module CoreEngine {
+    header "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreEngine-Swift.h"
+    requires objc
+}

@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/master.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/ActionGuardTests.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/ActionGuardTests.swiftdeps"
+  },
+  "/Users/najongseong/git_repository/GoStop/Tests/CoreEngineTests/SpecialRuleTests.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngineTests.build/SpecialRuleTests.swiftdeps"
+  }
+}

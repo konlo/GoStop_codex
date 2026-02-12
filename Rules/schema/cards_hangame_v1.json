@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "hangame_v1",
+  "deck": {
+    "totalCards": 48,
+    "months": 12,
+    "cardsPerMonth": 4,
+    "special": {
+      "bonusPi": ["11-4", "12-2"],
+      "rainBright": ["12-1"],
+      "godoriAnimals": ["2-1", "4-1", "8-2"]
+    }
+  }
+}

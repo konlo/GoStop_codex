@@ -1,0 +1,4 @@
+module GoStopUI {
+    header "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GoStopUI-Swift.h"
+    requires objc
+}
