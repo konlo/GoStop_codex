@@ -11,11 +11,13 @@ struct TestBridgeContractTests {
         #expect(stateResp.traceId == "r1")
         #expect(stateResp.state != nil)
         #expect(stateResp.state?.gamePhase == "setup")
+        #expect(stateResp.artifactRootPath != nil)
 
         let startResp = gateway.handle(APICommandV2(action: "start", requestId: "r2"))
         #expect(startResp.status == "ok")
         #expect(startResp.traceId == "r2")
         #expect(startResp.state?.gamePhase == "playing")
+        #expect(startResp.artifactRootPath != nil)
     }
 
     @Test func unknownActionReturnsErrorCode() {
@@ -24,6 +26,7 @@ struct TestBridgeContractTests {
         #expect(resp.status == "error")
         #expect(resp.errorCode == .unknownAction)
         #expect(resp.traceId == "x")
+        #expect(resp.artifactRootPath != nil)
     }
 
     @Test func debugDiffAndReplayExportActions() {

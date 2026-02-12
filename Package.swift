@@ -13,7 +13,8 @@ let package = Package(
         .library(name: "Debugger", targets: ["Debugger"]),
         .library(name: "GoStopUI", targets: ["GoStopUI"]),
         .library(name: "TestCLIKit", targets: ["TestCLIKit"]),
-        .executable(name: "GoStopTestCLI", targets: ["GoStopTestCLI"])
+        .executable(name: "GoStopTestCLI", targets: ["GoStopTestCLI"]),
+        .executable(name: "GoStopAgentRunner", targets: ["GoStopAgentRunner"])
     ],
     targets: [
         .target(
@@ -48,6 +49,11 @@ let package = Package(
             name: "GoStopTestCLI",
             dependencies: ["TestCLIKit"],
             path: "TestCLI/Sources/GoStopTestCLI"
+        ),
+        .executableTarget(
+            name: "GoStopAgentRunner",
+            dependencies: ["TestCLIKit"],
+            path: "TestCLI/Sources/GoStopAgentRunner"
         ),
         .testTarget(
             name: "CoreEngineTests",

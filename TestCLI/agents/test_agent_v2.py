@@ -9,21 +9,27 @@ from datetime import datetime
 
 
 class GoStopAgentV2:
-    def __init__(self, host="127.0.0.1", port=8080):
+    def __init__(self, host="127.0.0.1", port=8080, artifact_root=None, run_id=None):
         self.host = host
         self.port = port
         self.sock = None
         self.buffer = b""
-        self.log_file = "game_log.txt"
-        self.anomaly_file = "anomaly_report.md"
-        self.checklist_file = "rule_checklist_report.md"
+        self.run_id = run_id or datetime.now().strftime("py-v2-%Y%m%d%H%M%S")
+        base_root = artifact_root or os.path.join(".artifacts", "debug", self.run_id)
+        self.artifact_root = os.path.abspath(base_root)
+        os.makedirs(self.artifact_root, exist_ok=True)
+
+        self.log_file = os.path.join(self.artifact_root, "game_log.txt")
+        self.anomaly_file = os.path.join(self.artifact_root, "anomaly_report.md")
+        self.checklist_file = os.path.join(self.artifact_root, "rule_checklist_report.md")
+
         self.reset_files()
         self.reset_checks()
 
     def reset_files(self):
         for path in [self.log_file, self.anomaly_file, self.checklist_file]:
-            if os.path.exists(path):
-                os.remove(path)
+            with open(path, "w", encoding="utf-8"):
+                pass
 
     def reset_checks(self):
         self.checks = {
@@ -45,6 +51,7 @@ class GoStopAgentV2:
         self.sock.settimeout(2.0)
         self.buffer = b""
         self.log(f"Connected to {self.host}:{self.port}")
+        self.log(f"Artifacts root: {self.artifact_root}")
 
     def close(self):
         if self.sock:
@@ -55,7 +62,7 @@ class GoStopAgentV2:
             self.sock = None
 
     def send(self, action, **kwargs):
-        payload = {"action": action, "requestId": f"agent-{int(time.time()*1000)}"}
+        payload = {"action": action, "requestId": f"agent-{int(time.time() * 1000)}"}
         payload.update(kwargs)
         data = (json.dumps(payload) + "\n").encode("utf-8")
         self.sock.sendall(data)
@@ -80,28 +87,63 @@ class GoStopAgentV2:
             self.buffer += chunk
         return None
 
+    def _adopt_artifact_root(self, resp):
+        if not isinstance(resp, dict):
+            return
+        path = resp.get("artifactRootPath")
+        if not path or not isinstance(path, str):
+            return
+        if os.path.abspath(path) == self.artifact_root:
+            return
+
+        self.artifact_root = os.path.abspath(path)
+        os.makedirs(self.artifact_root, exist_ok=True)
+        self.log_file = os.path.join(self.artifact_root, "game_log.txt")
+        self.anomaly_file = os.path.join(self.artifact_root, "anomaly_report.md")
+        self.checklist_file = os.path.join(self.artifact_root, "rule_checklist_report.md")
+        for file_path in [self.log_file, self.anomaly_file, self.checklist_file]:
+            if not os.path.exists(file_path):
+                with open(file_path, "w", encoding="utf-8"):
+                    pass
+
     def request(self, action, **kwargs):
         self.send(action, **kwargs)
         resp = self.recv()
         if resp is None:
             self.fail("Communication Error", f"No response for action={action}")
             return None
+        self._adopt_artifact_root(resp)
         if resp.get("status") == "error":
+            self.checks["runtime_error_free"] = False
             self.checks["action_guard"] = self.checks["action_guard"] and resp.get("errorCode") != "internalError"
+            self.fail("API Error", f"action={action} error={resp.get('error')}")
+            return None
         return resp
 
     def recover_state(self, state):
-        phase = state.get("gamePhase")
-        if state.get("isReplayMode") is True:
-            self.request("quit")
-            state = self.request("state").get("state")
-        if state.get("isPaused") is True:
-            self.request("resume")
-            state = self.request("state").get("state")
-        if phase in ("setup", "gameOver"):
-            self.request("start")
-            state = self.request("state").get("state")
-        return state
+        while True:
+            progressed = False
+            phase = state.get("gamePhase")
+            if state.get("isReplayMode") is True:
+                resp = self.request("quit")
+                if not resp or "state" not in resp:
+                    return None
+                state = resp["state"]
+                progressed = True
+            if state.get("isPaused") is True:
+                resp = self.request("resume")
+                if not resp or "state" not in resp:
+                    return None
+                state = resp["state"]
+                progressed = True
+            if phase in ("setup", "gameOver"):
+                resp = self.request("start")
+                if not resp or "state" not in resp:
+                    return None
+                state = resp["state"]
+                progressed = True
+            if not progressed:
+                return state
 
     def play_round(self, round_idx):
         self.log(f"--- Round {round_idx} start ---")
@@ -112,6 +154,8 @@ class GoStopAgentV2:
         self.checks["state_polling_available"] = True
         state = state_resp["state"]
         state = self.recover_state(state)
+        if state is None:
+            return False
 
         stuck_step = None
         stuck_since = time.time()
@@ -133,6 +177,8 @@ class GoStopAgentV2:
 
             if state.get("isPaused") or state.get("isReplayMode") or phase in ("setup",):
                 state = self.recover_state(state)
+                if state is None:
+                    return False
                 continue
 
             if step == "decision":
@@ -159,7 +205,8 @@ class GoStopAgentV2:
                     self.fail("Logic Error", "selectHandCard but hand is empty")
                     return False
                 card = hand[0]
-                self.request("play", cardId=card.get("id"))
+                if not self.request("play", cardId=card.get("id")):
+                    return False
 
             elif step in ("matchHandCard", "matchDrawnCard"):
                 if pending is None:
@@ -170,17 +217,19 @@ class GoStopAgentV2:
                 if not matches:
                     self.fail("Logic Error", f"{step} but no matching table card for month={month}")
                     return False
-                self.request("select", tableCardId=matches[0].get("id"))
+                if not self.request("select", tableCardId=matches[0].get("id")):
+                    return False
 
             elif step == "decision":
-                # finish quickly for test pass/fail determinism
-                self.request("stop")
+                if not self.request("stop"):
+                    return False
 
     def fail(self, issue, context):
         self.checks["runtime_error_free"] = False
         report = [
             "# GoStop AI Anomaly Report",
             f"Generated at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+            f"Run ID: {self.run_id}",
             "",
             "## Issue",
             issue,
@@ -201,6 +250,7 @@ class GoStopAgentV2:
         lines = [
             "# GoStop Rule Checklist Report",
             f"Generated at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+            f"Run ID: {self.run_id}",
             f"Rounds: {rounds}",
             f"Reason: {reason}",
             "",
@@ -224,9 +274,16 @@ def main():
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", default=8080, type=int)
     parser.add_argument("--rounds", default=100, type=int)
+    parser.add_argument("--artifact-root", default=None)
+    parser.add_argument("--run-id", default=None)
     args = parser.parse_args()
 
-    agent = GoStopAgentV2(host=args.host, port=args.port)
+    agent = GoStopAgentV2(
+        host=args.host,
+        port=args.port,
+        artifact_root=args.artifact_root,
+        run_id=args.run_id,
+    )
     try:
         agent.connect()
         ok = True

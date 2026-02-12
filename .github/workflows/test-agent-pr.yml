@@ -1,0 +1,49 @@
+name: Test Agent PR
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test-agent-pr:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate fallback agent compile
+        run: bash TestCLI/scripts/compile_test_agent_v2.sh
+
+      - name: Run Swift agent (in-process, PR profile)
+        run: |
+          bash TestCLI/scripts/run_test_agent_in_worktree.sh \
+            --mode in-process \
+            --rounds 50 \
+            --poll-ms 25 \
+            --step-timeout 12000 \
+            --worktree-mode auto \
+            --worktree-keep never
+
+      - name: Run Swift agent (socket, PR profile)
+        run: |
+          bash TestCLI/scripts/run_test_agent_in_worktree.sh \
+            --mode socket \
+            --rounds 50 \
+            --poll-ms 25 \
+            --step-timeout 12000 \
+            --port 18080 \
+            --worktree-mode auto \
+            --worktree-keep never
+
+      - name: Verify tracked files unchanged
+        run: |
+          git diff --exit-code
+          git diff --cached --exit-code
+
+      - name: Upload debug artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gostop-test-agent-pr-artifacts
+          path: .artifacts/debug
+          if-no-files-found: ignore
