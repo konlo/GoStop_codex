@@ -184,16 +184,11 @@ private final class SocketCommandClient: AgentCommandClient {
     }
 
     private func connect() throws {
-        var hints = addrinfo(
-            ai_flags: AI_NUMERICSERV,
-            ai_family: AF_UNSPEC,
-            ai_socktype: SOCK_STREAM,
-            ai_protocol: IPPROTO_TCP,
-            ai_addrlen: 0,
-            ai_addr: nil,
-            ai_canonname: nil,
-            ai_next: nil
-        )
+        var hints = addrinfo()
+        hints.ai_flags = AI_NUMERICSERV
+        hints.ai_family = AF_UNSPEC
+        hints.ai_socktype = SOCK_STREAM
+        hints.ai_protocol = IPPROTO_TCP
 
         var info: UnsafeMutablePointer<addrinfo>?
         let status = getaddrinfo(host, String(port), &hints, &info)
@@ -297,7 +292,7 @@ private struct AgentSession {
 
 public final class GoStopTestAgentV3 {
     private let config: AgentRunConfig
-    private var checks: [String: Bool] = Self.defaultChecks
+    private var checks: [String: Bool]
 
     private var requestSequence: Int = 0
     private var lastAction: String?
@@ -313,6 +308,7 @@ public final class GoStopTestAgentV3 {
 
     public init(config: AgentRunConfig = AgentRunConfig()) {
         self.config = config
+        self.checks = Self.defaultChecks
     }
 
     public func run() -> AgentRunResult {
@@ -716,22 +712,27 @@ public final class GoStopTestAgentV3 {
         state: AgentStateDTO?
     ) -> AgentFailureContext {
         let summary = summarize(state: state ?? response?.state)
+        let fallbackResponse = APIResponseV2(
+            status: "error",
+            message: nil,
+            error: context,
+            errorCode: .internalError,
+            state: state,
+            traceId: "agent-failure",
+            timingMs: 0,
+            deckValidation: nil,
+            recentLogs: nil,
+            artifactRootPath: discoveredArtifactRootPath
+        )
+        let responseText = lastResponseText
+            ?? response.flatMap { compactJSONString($0) }
+            ?? compactJSONString(fallbackResponse)
+
         return AgentFailureContext(
             issue: issue,
             context: context,
             lastAction: lastAction,
-            lastResponse: lastResponseText ?? compactJSONString(response as APIResponseV2? ?? APIResponseV2(
-                status: "error",
-                message: nil,
-                error: context,
-                errorCode: .internalError,
-                state: state,
-                traceId: "agent-failure",
-                timingMs: 0,
-                deckValidation: nil,
-                recentLogs: nil,
-                artifactRootPath: discoveredArtifactRootPath
-            )),
+            lastResponse: responseText,
             stateSummary: summary
         )
     }

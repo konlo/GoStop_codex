@@ -575,6 +575,88 @@
       "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build",
       "wholeModuleOptimization" : false
     },
+    "C.GoStopAgentRunner-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/sources",
+      "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopAgentRunner/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "GoStopAgentRunner",
+      "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopAgentRunner.swiftmodule",
+      "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "GoStopAgentRunner_main",
+        "-swift-version",
+        "6",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gostop"
+      ],
+      "outputFileMapPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopAgentRunner.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopAgentRunner/main.swift"
+      ],
+      "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build",
+      "wholeModuleOptimization" : false
+    },
     "C.GoStopPackageTests-arm64-apple-macosx15.0-debug.module" : {
       "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
       "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/sources",
@@ -872,6 +954,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GoStopViewModelSmokeTests.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift"
         },
         {
@@ -892,6 +978,7 @@
       "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUITests.swiftmodule",
       "objects" : [
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GameplaySnapshotTests.swift.o",
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GoStopViewModelSmokeTests.swift.o",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o"
       ],
       "otherArguments" : [
@@ -937,6 +1024,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GoStopViewModelSmokeTests.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o"
         },
         {
@@ -947,6 +1038,7 @@
       "prepareForIndexing" : false,
       "sources" : [
         "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift",
+        "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GoStopViewModelSmokeTests.swift",
         "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift"
       ],
       "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build",
@@ -957,6 +1049,10 @@
       "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/sources",
       "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
       "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/GoStopTestAgentV3.swift"
+        },
         {
           "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift"
@@ -986,6 +1082,7 @@
       "moduleName" : "TestCLIKit",
       "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKit.swiftmodule",
       "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swift.o",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
       ],
       "otherArguments" : [
@@ -1028,6 +1125,10 @@
       "outputs" : [
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
         },
         {
@@ -1037,6 +1138,7 @@
       ],
       "prepareForIndexing" : false,
       "sources" : [
+        "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/GoStopTestAgentV3.swift",
         "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift"
       ],
       "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build",
@@ -1047,6 +1149,10 @@
       "fileList" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/sources",
       "importPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
       "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/GoStopTestAgentV3Tests.swift"
+        },
         {
           "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift"
@@ -1072,6 +1178,7 @@
       "moduleName" : "TestCLIKitTests",
       "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/TestCLIKitTests.swiftmodule",
       "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/GoStopTestAgentV3Tests.swift.o",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/TestBridgeContractTests.swift.o"
       ],
       "otherArguments" : [
@@ -1113,6 +1220,10 @@
       "outputs" : [
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/GoStopTestAgentV3Tests.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/TestBridgeContractTests.swift.o"
         },
         {
@@ -1122,6 +1233,7 @@
       ],
       "prepareForIndexing" : false,
       "sources" : [
+        "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/GoStopTestAgentV3Tests.swift",
         "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift"
       ],
       "tempsPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build",
@@ -1421,6 +1533,54 @@
       "-driver-use-frontend-path",
       "/Library/Developer/CommandLineTools/usr/bin/swiftc"
     ],
+    "GoStopAgentRunner" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "GoStopAgentRunner",
+      "-package-name",
+      "gostop",
+      "-incremental",
+      "-c",
+      "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopAgentRunner/main.swift",
+      "-I",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "GoStopAgentRunner_main",
+      "-swift-version",
+      "6",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gostop",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
     "GoStopPackageTests" : [
       "/Library/Developer/CommandLineTools/usr/bin/swiftc",
       "-module-name",
@@ -1576,6 +1736,7 @@
       "-incremental",
       "-c",
       "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GameplaySnapshotTests.swift",
+      "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GoStopViewModelSmokeTests.swift",
       "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift",
       "-I",
       "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
@@ -1623,6 +1784,7 @@
       "gostop",
       "-incremental",
       "-c",
+      "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/GoStopTestAgentV3.swift",
       "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift",
       "-I",
       "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
@@ -1671,6 +1833,7 @@
       "gostop",
       "-incremental",
       "-c",
+      "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/GoStopTestAgentV3Tests.swift",
       "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/TestBridgeContractTests.swift",
       "-I",
       "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules",
@@ -1731,6 +1894,12 @@
       "CoreEngine"
     ],
     "GameLogTests" : [
+      "GameLog",
+      "CoreEngine"
+    ],
+    "GoStopAgentRunner" : [
+      "TestCLIKit",
+      "Debugger",
       "GameLog",
       "CoreEngine"
     ],
@@ -1891,6 +2060,80 @@
       ],
       "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLogTests.build/sources"
     },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner-entitlement.plist"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/GoStopAgentRunner/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/sources"
+    },
+    "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CardDeckFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/CoreModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/GoStopEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/CoreEngine.build/ScoreCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Debugger.build/DebugPipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GameLog.build/GameJournal.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopAgentRunner.product/Objects.LinkFileList"
+    },
     "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopPackageTests.build/sources" : {
       "alwaysOutOfDate" : false,
       "inputs" : [
@@ -1974,11 +2217,23 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/GoStopViewModelSmokeTests.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUITests.build/PerformanceSmokeTests.swift.o"
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKitTests.build/GoStopTestAgentV3Tests.swift.o"
         },
         {
           "kind" : "file",
@@ -2052,6 +2307,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o"
         }
       ],
@@ -2092,6 +2351,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/GoStopViewModelSmokeTests.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/Tests/GoStopUITests/PerformanceSmokeTests.swift"
         }
       ],
@@ -2106,6 +2369,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/GoStopTestAgentV3.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift"
         }
       ],
@@ -2117,6 +2384,10 @@
         {
           "kind" : "virtual",
           "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/Tests/TestCLIKitTests/GoStopTestAgentV3Tests.swift"
         },
         {
           "kind" : "file",

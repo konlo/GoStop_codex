@@ -94,6 +94,8 @@ if [[ "$WORKTREE_MODE" == "off" ]]; then
   fi
   GOSTOP_WORKTREE_ACTIVE=1 \
   GOSTOP_ARTIFACT_BASE="$ROOT/.artifacts/debug" \
+  SWIFTPM_MODULECACHE_OVERRIDE="$ROOT/.build/module-cache" \
+  CLANG_MODULE_CACHE_PATH="$ROOT/.build/module-cache" \
   swift run GoStopAgentRunner "${ARGS[@]}"
   exit $?
 fi
@@ -120,9 +122,19 @@ fi
 echo "[worktree] adding detached worktree at $WORKTREE_DIR (base=$BASE_COMMIT)"
 git -C "$ROOT" worktree add --detach "$WORKTREE_DIR" "$BASE_COMMIT" >/dev/null
 
+echo "[worktree] syncing current workspace snapshot"
+rsync -a --delete \
+  --exclude ".git" \
+  --exclude ".worktrees" \
+  --exclude ".build" \
+  --exclude ".artifacts" \
+  --exclude ".swiftpm" \
+  "$ROOT/" "$WORKTREE_DIR/"
+
 STATUS=0
 (
   cd "$WORKTREE_DIR"
+  rm -rf .build .swiftpm
   ARGS=(
     --mode "$MODE"
     --rounds "$ROUNDS"
@@ -140,6 +152,8 @@ STATUS=0
   GOSTOP_WORKTREE_ACTIVE=1 \
   GOSTOP_ARTIFACT_BASE="$ROOT/.artifacts/debug" \
   GOSTOP_RUN_ID="$RUN_ID" \
+  SWIFTPM_MODULECACHE_OVERRIDE="$WORKTREE_DIR/.build/module-cache" \
+  CLANG_MODULE_CACHE_PATH="$WORKTREE_DIR/.build/module-cache" \
   swift run GoStopAgentRunner "${ARGS[@]}"
 ) || STATUS=$?
 

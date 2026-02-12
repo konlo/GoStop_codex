@@ -33,6 +33,9 @@ struct GoStopViewModelSmokeTests {
             let state = vm.state
 
             if state.gamePhase == .gameOver {
+                if reachedDecision {
+                    break
+                }
                 vm.startRound()
                 continue
             }

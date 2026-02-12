@@ -101,6 +101,6 @@ struct GoStopTestAgentV3Tests {
             return 28080
         }
 
-        return UInt16(ntohs(name.sin_port))
+        return UInt16(bigEndian: name.sin_port)
     }
 }

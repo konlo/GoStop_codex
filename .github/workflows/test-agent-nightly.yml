@@ -1,0 +1,50 @@
+name: Test Agent Nightly
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  test-agent-nightly:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate fallback agent compile
+        run: bash TestCLI/scripts/compile_test_agent_v2.sh
+
+      - name: Run Swift agent (in-process, nightly profile)
+        run: |
+          bash TestCLI/scripts/run_test_agent_in_worktree.sh \
+            --mode in-process \
+            --rounds 1000 \
+            --poll-ms 25 \
+            --step-timeout 12000 \
+            --worktree-mode auto \
+            --worktree-keep on-failure
+
+      - name: Run Swift agent (socket, nightly profile)
+        run: |
+          bash TestCLI/scripts/run_test_agent_in_worktree.sh \
+            --mode socket \
+            --rounds 1000 \
+            --poll-ms 25 \
+            --step-timeout 12000 \
+            --port 18080 \
+            --worktree-mode auto \
+            --worktree-keep on-failure
+
+      - name: Verify tracked files unchanged
+        run: |
+          git diff --exit-code -- App CoreEngine Debugger GameLog Rules TestCLI Tests Package.swift .github
+          git diff --cached --exit-code -- App CoreEngine Debugger GameLog Rules TestCLI Tests Package.swift .github
+
+      - name: Upload debug artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gostop-test-agent-nightly-artifacts
+          path: .artifacts/debug
+          if-no-files-found: ignore

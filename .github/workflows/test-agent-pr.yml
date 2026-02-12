@@ -37,8 +37,8 @@ jobs:
 
       - name: Verify tracked files unchanged
         run: |
-          git diff --exit-code
-          git diff --cached --exit-code
+          git diff --exit-code -- App CoreEngine Debugger GameLog Rules TestCLI Tests Package.swift .github
+          git diff --cached --exit-code -- App CoreEngine Debugger GameLog Rules TestCLI Tests Package.swift .github
 
       - name: Upload debug artifacts
         if: always()

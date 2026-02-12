@@ -15,7 +15,31 @@ public final class GoStopViewModel: ObservableObject {
     }
 
     public func startRound() {
-        handle(engine.execute(.start), sound: .start)
+        let initial = engine.execute(.start)
+        switch initial {
+        case .failure:
+            handle(initial, sound: .start)
+        case .success:
+            var settled = engine.snapshot()
+
+            // If the round ended immediately, retry once so users don't get stuck on instant game-over.
+            if settled.gamePhase == .gameOver {
+                _ = engine.execute(.start)
+                settled = engine.snapshot()
+            }
+
+            // If AI started, settle AI actions so the board reaches an interactive user state.
+            var guardCounter = 0
+            while settled.gamePhase == .playing,
+                  settled.currentPlayerIndex != PlayerID.user.rawValue,
+                  guardCounter < 24 {
+                guardCounter += 1
+                engine.forceAITurnsForTesting()
+                settled = engine.snapshot()
+            }
+
+            handle(.success(settled), sound: .start)
+        }
     }
 
     public func playCard(_ cardID: UUID) {
@@ -240,7 +264,7 @@ public struct GameRootView: View {
                 Text("한 판 시작")
                     .font(.system(size: 16, weight: .medium, design: .rounded))
                     .foregroundStyle(.white.opacity(0.85))
-                Button("Start") { vm.startRound() }
+                Button("게임 시작하기") { vm.startRound() }
                     .buttonStyle(PrimaryActionButtonStyle())
                     .accessibilityIdentifier("gostop.setup.start")
             }

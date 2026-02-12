@@ -2,6 +2,12 @@
   "": {
     "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/master.swiftdeps"
   },
+  "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/GoStopTestAgentV3.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/GoStopTestAgentV3.swiftdeps"
+  },
   "/Users/najongseong/git_repository/GoStop/TestCLI/Sources/TestCLIKit/TestBridgeV2.swift": {
     "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.d",
     "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/TestCLIKit.build/TestBridgeV2.swift.o",
