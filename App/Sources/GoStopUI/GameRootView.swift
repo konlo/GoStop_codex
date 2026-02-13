@@ -392,6 +392,7 @@ public struct GameRootView: View {
         }
         .padding(.top, 24)
         .transition(.asymmetric(insertion: .scale.combined(with: .opacity), removal: .opacity))
+        .allowsHitTesting(false)
     }
 
     private var statusText: String {
@@ -411,8 +412,6 @@ private struct CardView: View {
     let isSelectable: Bool
     let namespace: Namespace.ID
 
-    @State private var pressed = false
-
     var body: some View {
         ZStack {
             RoundedRectangle(cornerRadius: 8, style: .continuous)
@@ -430,14 +429,10 @@ private struct CardView: View {
             RoundedRectangle(cornerRadius: 8)
                 .strokeBorder(isSelectable ? Color.yellow.opacity(0.85) : Color.clear, lineWidth: 2)
         )
-        .shadow(color: .black.opacity(pressed ? 0.1 : 0.28), radius: pressed ? 2 : 7, x: 0, y: pressed ? 1 : 4)
-        .rotation3DEffect(.degrees(pressed ? 0 : (isSelectable ? -4 : 1.5)), axis: (x: 0.6, y: 0.8, z: 0))
-        .scaleEffect(pressed ? 0.97 : (isSelectable ? 1.03 : 1.0))
+        .shadow(color: .black.opacity(0.28), radius: 7, x: 0, y: 4)
+        .rotation3DEffect(.degrees(isSelectable ? -4 : 1.5), axis: (x: 0.6, y: 0.8, z: 0))
+        .scaleEffect(isSelectable ? 1.03 : 1.0)
         .matchedGeometryEffect(id: card.id, in: namespace)
-        .animation(.spring(response: 0.22, dampingFraction: 0.85), value: pressed)
-        .onLongPressGesture(minimumDuration: 0.01, maximumDistance: 12, perform: {}, onPressingChanged: { pressing in
-            pressed = pressing
-        })
     }
 
     @ViewBuilder
