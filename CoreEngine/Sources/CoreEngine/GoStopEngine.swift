@@ -19,6 +19,7 @@ private enum PendingSelectionSource {
 public final class GoStopEngine: @unchecked Sendable {
     public private(set) var state: GameState
     public let ruleSet: RuleSet
+    public var autoResolveAITurns: Bool
 
     private var rng: SeededGenerator
     private var pendingSelectionSource: PendingSelectionSource?
@@ -26,9 +27,14 @@ public final class GoStopEngine: @unchecked Sendable {
     private var turnNoMatchCardID: UUID?
     private var recentLogs: [String] = []
 
-    public init(ruleSet: RuleSet = .hangameStyleV1, seed: UInt64 = UInt64(Date().timeIntervalSince1970)) {
+    public init(
+        ruleSet: RuleSet = .hangameStyleV1,
+        seed: UInt64 = UInt64(Date().timeIntervalSince1970),
+        autoResolveAITurns: Bool = true
+    ) {
         self.ruleSet = ruleSet
         self.rng = SeededGenerator(seed: seed)
+        self.autoResolveAITurns = autoResolveAITurns
         self.state = GameState()
         log("ENGINE", "Initialized seed=\(seed)")
     }
@@ -48,6 +54,23 @@ public final class GoStopEngine: @unchecked Sendable {
 
     public func forceAITurnsForTesting() {
         runAITurnsIfNeeded()
+    }
+
+    @discardableResult
+    public func runSingleAITurnStep() -> Bool {
+        guard state.gamePhase == .playing,
+              !state.isPaused,
+              !state.isReplayMode,
+              state.currentPlayerIndex == PlayerID.ai.rawValue else {
+            return false
+        }
+
+        do {
+            return try performSingleAITurnStep()
+        } catch {
+            log("ERROR", "AI step error: \(error.localizedDescription)")
+            return false
+        }
     }
 
     public func stateDTO() -> AgentStateDTO {
@@ -91,7 +114,9 @@ public final class GoStopEngine: @unchecked Sendable {
             case .quit:
                 try quitToSetup()
             }
-            runAITurnsIfNeeded()
+            if autoResolveAITurns {
+                runAITurnsIfNeeded()
+            }
             return .success(state)
         } catch let error as EngineError {
             log("ERROR", "\(command) failed: \(error.message)")
@@ -197,6 +222,9 @@ public final class GoStopEngine: @unchecked Sendable {
             }
             guard state.turnStep == .decision else {
                 return EngineError(code: .invalidStep, message: "go is only valid during decision")
+            }
+            if state.players[PlayerID.user.rawValue].handCards.isEmpty {
+                return EngineError(code: .invalidStep, message: "go is not allowed when hand is empty; stop is required")
             }
         case .stop:
             guard state.gamePhase == .playing else {
@@ -332,6 +360,9 @@ public final class GoStopEngine: @unchecked Sendable {
         guard state.currentPlayerIndex == actor.rawValue else {
             throw EngineError(code: .invalidPlayer, message: "Not \(actor) turn")
         }
+        guard !state.players[actor.rawValue].handCards.isEmpty else {
+            throw EngineError(code: .invalidStep, message: "go is not allowed when hand is empty; stop is required")
+        }
         state.players[actor.rawValue].goCount += 1
         state.players[actor.rawValue].lastGoScore = state.players[actor.rawValue].score
         state.goDeclarerIndex = actor.rawValue
@@ -344,6 +375,10 @@ public final class GoStopEngine: @unchecked Sendable {
         guard state.currentPlayerIndex == actor.rawValue else {
             throw EngineError(code: .invalidPlayer, message: "Not \(actor) turn")
         }
+        applyStopAndFinish(actor: actor, reason: "stop", logReason: "stop")
+    }
+
+    private func applyStopAndFinish(actor: PlayerID, reason: String, logReason: String) {
         let raw = state.players[actor.rawValue].score
         let adjusted = ScoreCalculator.applyGoMultiplier(
             score: raw,
@@ -351,8 +386,8 @@ public final class GoStopEngine: @unchecked Sendable {
             multipliers: ruleSet.goMultipliers
         )
         state.players[actor.rawValue].score = adjusted
-        finishGame(winner: actor, reason: "stop")
-        log("ACTION", "stop actor=\(actor.rawValue) raw=\(raw) adjusted=\(adjusted)")
+        finishGame(winner: actor, reason: reason)
+        log("ACTION", "stop actor=\(actor.rawValue) reason=\(logReason) raw=\(raw) adjusted=\(adjusted)")
     }
 
     private func pauseGame() throws {
@@ -453,6 +488,11 @@ public final class GoStopEngine: @unchecked Sendable {
 
         if state.players[actor.rawValue].ppeokCount >= 3 {
             finishGame(winner: actor.opponent, reason: "3 ppeok")
+            return
+        }
+
+        if state.players[actor.rawValue].handCards.isEmpty {
+            applyStopAndFinish(actor: actor, reason: "forced stop (empty hand)", logReason: "forced-stop-empty-hand")
             return
         }
 
@@ -561,35 +601,41 @@ public final class GoStopEngine: @unchecked Sendable {
               state.currentPlayerIndex == PlayerID.ai.rawValue,
               safetyCounter < 200 {
             safetyCounter += 1
-            do {
-                switch state.turnStep {
-                case .selectHandCard:
-                    guard let card = bestAICard() else {
-                        endByDeckDepletion(reason: "AI has no playable card")
-                        return
-                    }
-                    try play(cardID: card.id, actor: .ai)
-                case .matchHandCard, .matchDrawnCard:
-                    guard
-                        let pending = state.pendingMatchCard,
-                        let selected = state.tableCards.first(where: { $0.month == pending.month })
-                    else {
-                        throw EngineError(code: .invalidCardSelection, message: "AI match selection missing")
-                    }
-                    try select(tableCardID: selected.id, actor: .ai)
-                case .decision:
-                    if state.players[PlayerID.ai.rawValue].goCount >= 2 || state.players[PlayerID.ai.rawValue].score >= 10 {
-                        try declareStop(actor: .ai)
-                    } else {
-                        try declareGo(actor: .ai)
-                    }
-                case .drawCard, .turnComplete:
-                    return
-                }
-            } catch {
-                log("ERROR", "AI turn error: \(error.localizedDescription)")
+            if !runSingleAITurnStep() {
                 break
             }
+        }
+    }
+
+    private func performSingleAITurnStep() throws -> Bool {
+        switch state.turnStep {
+        case .selectHandCard:
+            guard let card = bestAICard() else {
+                endByDeckDepletion(reason: "AI has no playable card")
+                return false
+            }
+            try play(cardID: card.id, actor: .ai)
+            return true
+        case .matchHandCard, .matchDrawnCard:
+            guard
+                let pending = state.pendingMatchCard,
+                let selected = state.tableCards.first(where: { $0.month == pending.month })
+            else {
+                throw EngineError(code: .invalidCardSelection, message: "AI match selection missing")
+            }
+            try select(tableCardID: selected.id, actor: .ai)
+            return true
+        case .decision:
+            if state.players[PlayerID.ai.rawValue].handCards.isEmpty {
+                try declareStop(actor: .ai)
+            } else if state.players[PlayerID.ai.rawValue].goCount >= 2 || state.players[PlayerID.ai.rawValue].score >= 10 {
+                try declareStop(actor: .ai)
+            } else {
+                try declareGo(actor: .ai)
+            }
+            return true
+        case .drawCard, .turnComplete:
+            return false
         }
     }
 

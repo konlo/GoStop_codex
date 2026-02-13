@@ -24,6 +24,7 @@ public struct AgentRunConfig: Codable, Hashable, Sendable {
     public let runID: String
     public let artifactBasePath: String?
     public let manageSocketBridge: Bool
+    public let watch: Bool
 
     public init(
         mode: AgentTransport = .inProcess,
@@ -36,7 +37,8 @@ public struct AgentRunConfig: Codable, Hashable, Sendable {
         stopOnFailure: Bool = true,
         runID: String = UUID().uuidString.lowercased(),
         artifactBasePath: String? = nil,
-        manageSocketBridge: Bool = true
+        manageSocketBridge: Bool = true,
+        watch: Bool = false
     ) {
         self.mode = mode
         self.rounds = max(1, rounds)
@@ -49,6 +51,7 @@ public struct AgentRunConfig: Codable, Hashable, Sendable {
         self.runID = runID
         self.artifactBasePath = artifactBasePath
         self.manageSocketBridge = manageSocketBridge
+        self.watch = watch
     }
 }
 
@@ -298,6 +301,7 @@ public final class GoStopTestAgentV3 {
     private var lastAction: String?
     private var lastResponseText: String?
     private var discoveredArtifactRootPath: String?
+    private var lastWatchSignature: String?
 
     private static let defaultChecks: [String: Bool] = [
         "state_polling_available": false,
@@ -313,6 +317,7 @@ public final class GoStopTestAgentV3 {
 
     public func run() -> AgentRunResult {
         checks = Self.defaultChecks
+        lastWatchSignature = nil
         let startedAtMs = Self.nowMs()
 
         var roundsCompleted = 0
@@ -324,6 +329,7 @@ public final class GoStopTestAgentV3 {
             discoveredArtifactRootPath = discoveredArtifactRootPath ?? session?.client.artifactRootPath
 
             for round in 1...config.rounds {
+                emitWatch("round \(round)/\(config.rounds) begin")
                 if let roundFailure = playRound(roundIndex: round, client: session!.client) {
                     failure = roundFailure
                     if config.stopOnFailure {
@@ -331,6 +337,7 @@ public final class GoStopTestAgentV3 {
                     }
                 } else {
                     roundsCompleted += 1
+                    emitWatch("round \(round)/\(config.rounds) complete")
                 }
             }
         } catch {
@@ -526,6 +533,7 @@ public final class GoStopTestAgentV3 {
                 )
             }
             state = polledState
+            emitWatchState(round: roundIndex, state: state)
 
             if state.gamePhase == GamePhase.gameOver.rawValue {
                 return nil
@@ -687,15 +695,55 @@ public final class GoStopTestAgentV3 {
             if response.status == "error" {
                 checks["runtime_error_free"] = false
                 checks["action_guard"] = checks["action_guard"] == true && response.errorCode != .internalError
+                emitWatchAction(action: action, response: response, isError: true)
                 return nil
             }
 
+            emitWatchAction(action: action, response: response, isError: false)
             return response
         } catch {
             checks["runtime_error_free"] = false
             lastResponseText = "{\"error\":\"\(error.localizedDescription)\"}"
+            emitWatch("action=\(action) transport_error=\(error.localizedDescription)")
             return nil
         }
+    }
+
+    private func emitWatchAction(action: String, response: APIResponseV2, isError: Bool) {
+        guard config.watch, action != "state" else { return }
+
+        var parts: [String] = [
+            "action=\(action)",
+            "status=\(isError ? "error" : "ok")"
+        ]
+        if let state = response.state {
+            let actor = state.currentPlayerIndex == PlayerID.user.rawValue ? "YOU" : "AI"
+            parts.append("phase=\(state.gamePhase)")
+            parts.append("step=\(state.turnStep)")
+            parts.append("actor=\(actor)")
+            parts.append("msg=\(state.message)")
+        } else if let message = response.message {
+            parts.append("msg=\(message)")
+        } else if let error = response.error {
+            parts.append("error=\(error)")
+        }
+        emitWatch(parts.joined(separator: " "))
+    }
+
+    private func emitWatchState(round: Int, state: AgentStateDTO) {
+        guard config.watch else { return }
+        let actor = state.currentPlayerIndex == PlayerID.user.rawValue ? "YOU" : "AI"
+        let signature = "\(round)|\(state.gamePhase)|\(state.turnStep)|\(actor)|\(state.message)"
+        guard signature != lastWatchSignature else { return }
+        lastWatchSignature = signature
+        emitWatch(
+            "round=\(round) phase=\(state.gamePhase) step=\(state.turnStep) actor=\(actor) userHand=\(state.players.first?.handCards.count ?? 0) aiHand=\(state.players.dropFirst().first?.handCards.count ?? 0) table=\(state.tableCards.count) draw=\(state.drawPile.count) msg=\(state.message)"
+        )
+    }
+
+    private func emitWatch(_ text: String) {
+        guard config.watch else { return }
+        print("[watch] \(text)")
     }
 
     private func compactJSONString<T: Encodable>(_ payload: T) -> String? {

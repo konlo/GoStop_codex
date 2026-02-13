@@ -45,6 +45,7 @@ private struct RunnerOptions {
     var worktreePath: String
     var worktreeKeep: WorktreeKeep = .onFailure
     var stopOnFailure = true
+    var watch = false
 
     init() {
         let cwd = FileManager.default.currentDirectoryPath
@@ -66,6 +67,7 @@ private func usage() -> String {
         "  --worktree-path <abs-path>",
         "  --worktree-keep never|on-failure|always",
         "  --stop-on-failure true|false",
+        "  --watch true|false",
         "  --help"
     ].joined(separator: "\n")
 }
@@ -154,6 +156,16 @@ private func parseOptions(arguments: [String]) throws -> RunnerOptions {
             default:
                 throw RunnerError.invalidValue(flag: flag, value: value)
             }
+        case "--watch":
+            let value = try readValue(for: flag)
+            switch value {
+            case "true":
+                options.watch = true
+            case "false":
+                options.watch = false
+            default:
+                throw RunnerError.invalidValue(flag: flag, value: value)
+            }
         default:
             throw RunnerError.invalidValue(flag: "argument", value: flag)
         }
@@ -181,7 +193,8 @@ private func runViaWorktreeScript(_ options: RunnerOptions) throws -> Int32 {
         "--worktree-mode", options.worktreeMode.rawValue,
         "--worktree-path", options.worktreePath,
         "--worktree-keep", options.worktreeKeep.rawValue,
-        "--stop-on-failure", options.stopOnFailure ? "true" : "false"
+        "--stop-on-failure", options.stopOnFailure ? "true" : "false",
+        "--watch", options.watch ? "true" : "false"
     ]
 
     if let seedBase = options.seedBase {
@@ -225,7 +238,8 @@ do {
         stopOnFailure: options.stopOnFailure,
         runID: runID,
         artifactBasePath: artifactBasePath,
-        manageSocketBridge: true
+        manageSocketBridge: true,
+        watch: options.watch
     )
 
     let result = GoStopTestAgentV3(config: config).run()

@@ -844,6 +844,10 @@
       "inputs" : [
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/BridgeSyncedGameRootView.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift"
         },
         {
@@ -875,6 +879,7 @@
       "moduleName" : "GoStopUI",
       "moduleOutputPath" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/Modules/GoStopUI.swiftmodule",
       "objects" : [
+        "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView.swift.o",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/GameRootView.swift.o",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/resource_bundle_accessor.swift.o"
@@ -919,6 +924,10 @@
       "outputs" : [
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o"
         },
         {
@@ -936,6 +945,7 @@
       ],
       "prepareForIndexing" : false,
       "sources" : [
+        "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/BridgeSyncedGameRootView.swift",
         "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift",
         "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift",
         "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift"
@@ -1685,6 +1695,7 @@
       "gostop",
       "-incremental",
       "-c",
+      "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/BridgeSyncedGameRootView.swift",
       "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift",
       "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/GameRootView.swift",
       "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/DerivedSources/resource_bundle_accessor.swift",
@@ -2201,6 +2212,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o"
         },
         {
@@ -2322,6 +2337,10 @@
         {
           "kind" : "virtual",
           "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/BridgeSyncedGameRootView.swift"
         },
         {
           "kind" : "file",

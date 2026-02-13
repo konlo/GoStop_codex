@@ -2,6 +2,12 @@
   "": {
     "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/master.swiftdeps"
   },
+  "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/BridgeSyncedGameRootView.swift": {
+    "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView.d",
+    "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView.swift.o",
+    "swiftmodule": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/BridgeSyncedGameRootView.swiftdeps"
+  },
   "/Users/najongseong/git_repository/GoStop/App/Sources/GoStopUI/FeedbackManager.swift": {
     "dependencies": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.d",
     "object": "/Users/najongseong/git_repository/GoStop/.build/arm64-apple-macosx/debug/GoStopUI.build/FeedbackManager.swift.o",

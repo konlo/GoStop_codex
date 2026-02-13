@@ -83,6 +83,7 @@ struct SpecialRuleTests {
         let deck = CardDeckFactory.createFullDeck(seed: 3)
 
         let hand = card(month: .january, slot: 1, from: deck)
+        let extraHand = card(month: .march, slot: 1, from: deck)
         let table = card(month: .january, slot: 2, from: deck)
         let draw = card(month: .february, slot: 4, from: deck)
 
@@ -90,7 +91,7 @@ struct SpecialRuleTests {
         captured.append(contentsOf: deck.filter { $0.kind == .junk }.prefix(15))
         captured.append(contentsOf: deck.filter { $0.kind == .ribbon }.prefix(5))
 
-        var user = PlayerState(id: .user, handCards: [hand], capturedCards: captured)
+        var user = PlayerState(id: .user, handCards: [hand, extraHand], capturedCards: captured)
         user.score = ScoreCalculator.calculate(for: captured).total
 
         let ai = PlayerState(id: .ai, handCards: [], capturedCards: [], score: 0)
@@ -114,6 +115,39 @@ struct SpecialRuleTests {
         #expect(next.turnStep == .decision)
         #expect(next.currentPlayerIndex == 0)
         #expect(next.players[0].score >= 7)
+    }
+
+    @Test func emptyHandForcesStop() {
+        let engine = GoStopEngine(seed: 888)
+        let deck = CardDeckFactory.createFullDeck(seed: 4)
+
+        let hand = card(month: .january, slot: 1, from: deck)
+        let table = card(month: .february, slot: 1, from: deck)
+        let draw = card(month: .march, slot: 1, from: deck)
+        let aiHand = card(month: .april, slot: 1, from: deck)
+
+        let user = PlayerState(id: .user, handCards: [hand], capturedCards: [], score: 0)
+        let ai = PlayerState(id: .ai, handCards: [aiHand], capturedCards: [], score: 0)
+
+        let state = GameState(
+            round: 1,
+            turn: 0,
+            gamePhase: .playing,
+            turnStep: .selectHandCard,
+            players: [user, ai],
+            tableCards: [table],
+            drawPile: [draw],
+            currentPlayerIndex: PlayerID.user.rawValue,
+            message: "test"
+        )
+        engine.replaceStateForTesting(state)
+
+        _ = engine.execute(.play(hand.id))
+
+        let next = engine.snapshot()
+        #expect(next.gamePhase == .gameOver)
+        #expect(next.gameResult?.winner == .user)
+        #expect(next.gameResult?.reason == "forced stop (empty hand)")
     }
 
     private func card(month: CardMonth, slot: Int, from deck: [HwatuCard]) -> HwatuCard {

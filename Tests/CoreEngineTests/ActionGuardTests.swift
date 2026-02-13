@@ -69,4 +69,32 @@ struct ActionGuardTests {
         #expect(text.contains("start from") || text == "already playable")
         #expect(engine.snapshot().gamePhase == .playing)
     }
+
+    @Test func goRejectedWhenHandEmptyAtDecision() {
+        let engine = GoStopEngine(seed: 16)
+        let state = GameState(
+            round: 1,
+            turn: 0,
+            gamePhase: .playing,
+            turnStep: .decision,
+            players: [
+                PlayerState(id: .user, handCards: [], capturedCards: [], score: 8),
+                PlayerState(id: .ai, handCards: [], capturedCards: [], score: 0)
+            ],
+            tableCards: [],
+            drawPile: [],
+            currentPlayerIndex: PlayerID.user.rawValue,
+            message: "decision"
+        )
+        engine.replaceStateForTesting(state)
+
+        let result = engine.execute(.go)
+        switch result {
+        case .success:
+            Issue.record("go should be rejected when user hand is empty")
+        case let .failure(error):
+            #expect(error.code == .invalidStep)
+            #expect(error.message.contains("hand is empty"))
+        }
+    }
 }

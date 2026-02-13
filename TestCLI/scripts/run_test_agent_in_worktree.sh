@@ -14,6 +14,7 @@ WORKTREE_MODE="auto"
 WORKTREE_PATH="$ROOT/.worktrees"
 WORKTREE_KEEP="on-failure"
 STOP_ON_FAILURE="true"
+WATCH="false"
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
@@ -61,6 +62,10 @@ while [[ $# -gt 0 ]]; do
       STOP_ON_FAILURE="$2"
       shift 2
       ;;
+    --watch)
+      WATCH="$2"
+      shift 2
+      ;;
     *)
       echo "Unknown argument: $1" >&2
       exit 2
@@ -78,6 +83,11 @@ if [[ "$WORKTREE_KEEP" != "never" && "$WORKTREE_KEEP" != "on-failure" && "$WORKT
   exit 2
 fi
 
+if [[ "$WATCH" != "true" && "$WATCH" != "false" ]]; then
+  echo "Invalid --watch: $WATCH (expected true|false)" >&2
+  exit 2
+fi
+
 if [[ "$WORKTREE_MODE" == "off" ]]; then
   ARGS=(
     --mode "$MODE"
@@ -88,6 +98,7 @@ if [[ "$WORKTREE_MODE" == "off" ]]; then
     --port "$PORT"
     --worktree off
     --stop-on-failure "$STOP_ON_FAILURE"
+    --watch "$WATCH"
   )
   if [[ -n "$SEED_BASE" ]]; then
     ARGS+=(--seed-base "$SEED_BASE")
@@ -144,6 +155,7 @@ STATUS=0
     --port "$PORT"
     --worktree off
     --stop-on-failure "$STOP_ON_FAILURE"
+    --watch "$WATCH"
   )
   if [[ -n "$SEED_BASE" ]]; then
     ARGS+=(--seed-base "$SEED_BASE")

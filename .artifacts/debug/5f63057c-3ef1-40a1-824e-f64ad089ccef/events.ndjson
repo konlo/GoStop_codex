@@ -1,0 +1,2 @@
+{"afterHash":"1abb5b6358d70a1606dda6ab46b1e963b4e7a782b0d95b4bd6f014589a3ab8e9","beforeHash":"1abb5b6358d70a1606dda6ab46b1e963b4e7a782b0d95b4bd6f014589a3ab8e9","command":"state","error":"","errorCode":"","message":"Welcome to GoStop","status":"ok","traceId":"r1","ts":"1770985778641"}
+{"afterHash":"77bd331153f7f67ddfa8b15bca47494ce9c2202a6a018f64ef3b70605d853e71","beforeHash":"1abb5b6358d70a1606dda6ab46b1e963b4e7a782b0d95b4bd6f014589a3ab8e9","command":"start","error":"","errorCode":"","message":"Round started","status":"ok","traceId":"r2","ts":"1770985778643"}
